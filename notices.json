@@ -1,6 +1,15 @@
 {
   "notices": [
     {
+      "id": "2026-12-05-0713",
+      "date": "2026-12-05",
+      "until": "2026-12-19",
+      "title_ko": "0.7.13 업데이트 안내",
+      "title_en": "Nori 0.7.13 is released!",
+      "body_ko": "신규 기능\n\n• Grid · Scene 테마 미리보기 영상\n• 버튼 설명 줄 끄기 (설정 › 디스플레이, 빠른 설정 › 화면)\n• SKULL DS · Xendroid+ 한국어 버전 에뮬레이터 지원\n• 홈 칸을 첫 화면 전체 크기까지 확대\n\n0.7.13.1 수정\n\n• 토르 아래 화면이 세로로 늘어나던 문제\n• 대괄호가 있는 m3u 게임이 디스크마다 따로 보이던 문제\n\n토르를 쓰시는 분은 「업데이트 확인」으로 0.7.13.1을 설치해 주십시오.",
+      "body_en": "New\n\n• Preview videos in the Grid and Scene themes\n• Option to hide the button hints (Settings › Display, Quick settings › Screen)\n• SKULL DS and the Korean build of Xendroid+ are supported\n• Home tiles can be as large as the whole first screen\n\nFixed in 0.7.13.1\n\n• The Thor bottom screen was stretched vertically\n• m3u games with square brackets in the name showed each disc separately\n\nThor users, please install 0.7.13.1 from \"Check for updates\"."
+    },
+    {
       "id": "2026-11-10-061",
       "date": "2026-11-10",
       "until": "2026-11-30",
