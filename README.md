@@ -266,7 +266,7 @@ Roms/arcade/fbneo/gunbird.zip    ← FinalBurn Neo 칸
 3. 게임 바로가기를 `.desktop` 파일로 내보냅니다.
 4. 내보낸 파일을 `windows` 폴더에 넣고 Nori에서 다시 훑습니다.
 
-`.exe` 파일이나 게임 폴더를 그대로 넣는 방식은 지원하지 않습니다. `pc` 폴더는 MS-DOS 칸입니다. 실제 윈도우 게임과 실제 Winlator로는 아직 확인하지 못했으니, 문제가 있으면 알려 주세요.
+`.exe` 파일이나 게임 폴더를 그대로 넣는 방식은 지원하지 않습니다. `pc` 폴더는 MS-DOS 칸입니다. Winlator Cmod 바로가기는 AYN Thor 에서 Winlator Cmod 13.1.1 로 Nori 에서 켜지는 것까지 확인했습니다(2026-12-11, Wine 기본 프로그램으로 확인). 게임이 얼마나 잘 돌아가는지는 Winlator 설정과 기기 성능에 따라 다릅니다. DOSBox Pure 묶음 방식은 아직 실기 확인 전이니, 문제가 있으면 알려 주세요.
 
 ## 지원 기기와 에뮬레이터
 
@@ -295,7 +295,7 @@ Roms/arcade/fbneo/gunbird.zip    ← FinalBurn Neo 칸
 | Saturn | Yaba Sanshiro 2, Saturn.emu |
 | PICO-8 | PICO-8, Pixl8, Infinity |
 | 아케이드 | RetroArch, MAME4droid, NEO.emu, Flycast |
-| 윈도우 | RetroArch(DOSBox Pure), Winlator Cmod |
+| 윈도우 | Winlator Cmod (Thor 에서 확인), RetroArch(DOSBox Pure, 실기 확인 전) |
 | 그 밖의 고전기 | RetroArch (코어는 RetroArch 안에서 먼저 받아 두세요. 코어가 없으면 오류 없이 멈출 수 있습니다) |
 
 - **Xbox 에뮬레이터 [hakuX](https://github.com/rfandango/hakuX)를 지원합니다.** `xbox` 폴더에 `.iso`나 `.xiso` 파일을 넣고, Xbox 칸의 에뮬레이터를 hakuX로 고르면 바로 켜집니다.

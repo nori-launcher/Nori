@@ -270,7 +270,7 @@ If a metadata file (`metadata.pegasus.txt`) names an app and core, Nori follows 
 3. Export the game's shortcut as a `.desktop` file.
 4. Put the exported file in the `windows` folder and rescan in Nori.
 
-Loose game folders and `.exe` files aren't supported. The `pc` folder is for MS-DOS. This hasn't been tested with actual Windows games or the real Winlator app yet, so please report any problems.
+Loose game folders and `.exe` files aren't supported. The `pc` folder is for MS-DOS. Winlator Cmod shortcuts were tested on an AYN Thor with Winlator Cmod 13.1.1, launched from Nori (December 11, 2026, with a built-in Wine program). How well a game runs depends on your Winlator settings and device. The DOSBox Pure bundle route hasn't been device-tested yet, so please report any problems.
 
 ## Systems and emulators
 
@@ -298,7 +298,7 @@ Loose game folders and `.exe` files aren't supported. The `pc` folder is for MS-
 | Dreamcast | Redream, Flycast |
 | Saturn | Yaba Sanshiro 2, Saturn.emu |
 | PICO-8 | PICO-8, Pixl8, Infinity |
-| Windows | RetroArch (DOSBox Pure), Winlator Cmod |
+| Windows | Winlator Cmod (tested on Thor), RetroArch (DOSBox Pure, not yet device-tested) |
 | Other classic systems | RetroArch (download the cores inside RetroArch first) |
 
 - **Nori supports the Xbox emulator [hakuX](https://github.com/rfandango/hakuX).** Put `.iso` or `.xiso` files in the `xbox` folder, choose hakuX as the emulator for Xbox, and games open directly.
