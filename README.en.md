@@ -97,7 +97,7 @@ Day, Night, or By time. Night comes in navy or OLED black, and the accent palett
 ![Themes and colors](docs/images_en/07_colors.png)
 
 ### Achievements and records
-508 built-in achievements (bronze, silver, gold), per-game play time and rankings, and yearly and monthly records. Link your RetroAchievements account and beaten games get a medal.
+539 built-in achievements (bronze, silver, gold), per-game play time and rankings, and yearly and monthly records. Link your RetroAchievements account and beaten games get a medal.
 
 ![Achievements and records](docs/images_en/08_achievements.png)
 
@@ -132,7 +132,7 @@ With [Obtainium](https://github.com/ImranR98/Obtainium) you get new versions aut
   </a>
 </p>
 
-**Requirements:** Android 8.0 or later. Designed for landscape screens and tested mostly on 4:3 (1280×960).
+**Requirements:** Android 8.0 or later. Designed for landscape screens and tested on 1:1 (RG Rotate), 4:3 (Nova), 16:9 (Odin 3) and dual-screen (Thor) devices.
 
 The app follows your device language. To switch, go to Settings → General → Language.
 
