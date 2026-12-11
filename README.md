@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/nori-launcher/Nori?label=%EC%B5%9C%EC%8B%A0%ED%8C%90&color=58A6FF" alt="최신 버전"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/nori-launcher/Nori?label=%EC%B5%9C%EC%8B%A0%20%EB%B2%84%EC%A0%84&color=58A6FF" alt="최신 버전"></a>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/nori-launcher/Nori/total?label=%EB%B0%9B%EC%9D%80%20%EC%88%98&color=FF6FA0" alt="받은 수"></a>
   <img src="https://img.shields.io/badge/%EB%B2%A0%ED%83%80-%EB%AC%B4%EB%A3%8C-3FB950" alt="베타 무료">
   <img src="https://img.shields.io/badge/Android-8.0%2B-34A853?logo=android&logoColor=white" alt="Android 8.0+">
