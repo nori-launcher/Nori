@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/brand/nori_header.png" alt="Nori — 고르는 순간부터 놀이, 안드로이드용 에뮬레이터 게임 런처" width="100%">
+  <img src="docs/brand/nori_banner.png" alt="Nori your retro games" width="100%">
 </p>
 
 <p align="center">
@@ -26,13 +26,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=uuzb58fP-RA"><img src="https://img.youtube.com/vi/uuzb58fP-RA/maxresdefault.jpg" alt="Nori 2분 소개 영상 (유튜브)" width="70%"></a>
-  <br><a href="https://www.youtube.com/watch?v=uuzb58fP-RA"><b>▶ 2분 소개 영상 보기 (유튜브)</b></a>
-</p>
-
-<p align="center">
-  <img src="docs/media/nori_roulette.gif" alt="휠을 세게 돌리면 룰렛처럼 돌다가 「오늘은 이 게임!」에 멈추는 노리 화면" width="100%">
-  <br><sub>휠을 세게 돌리면 룰렛처럼 돌다가 오늘 할 게임에 멈춥니다. 실제 앱 화면입니다.</sub>
+  <a href="https://www.youtube.com/watch?v=8sUa3aGm88g"><img src="https://img.youtube.com/vi/8sUa3aGm88g/maxresdefault.jpg" alt="Nori 1분 세팅 영상 (유튜브)" width="70%"></a>
+  <br><a href="https://www.youtube.com/watch?v=8sUa3aGm88g"><b>▶ 1분 세팅 영상 보기 (유튜브)</b></a>
 </p>
 
 > [!WARNING]
@@ -364,7 +359,7 @@ Roms/arcade/fbneo/gunbird.zip    ← FinalBurn Neo 칸
 - 기기 로고는 어느 기기의 게임인지 알아보기 위한 표시로만 씁니다. 소니, 닌텐도, 세가, NEC, 캡콤, SNK, 사미, 아타리, 코모도어, 싱클레어, 콜레코, Lexaloffle 등 각 회사와 MAME, FinalBurn Neo 프로젝트의 상표이며, 노리는 이들과 관계가 없습니다.
 - 기본 아바타는 [Microsoft Fluent UI Emoji](https://github.com/microsoft/fluentui-emoji)(MIT License)입니다.
 - 게임 표지·로고·배경 그림의 권리는 각 회사에 있습니다.
-- 같이 넣은 글꼴은 SIL Open Font License 1.1을 따릅니다: [Pretendard](https://github.com/orioncactus/pretendard), [마루부리](https://hangeul.naver.com/font)(© NAVER Corporation). 라이선스 전문은 앱의 설정 → 정보에 있습니다.
+- 같이 넣은 글꼴은 SIL Open Font License 1.1을 따릅니다: Paperlogy(© Lee Juim), [IBM Plex Sans KR](https://github.com/IBM/plex)(© IBM Corp.). 라이선스 전문은 앱의 설정 → 정보에 있습니다.
 - 그림 자동 받기는 [ScreenScraper](https://www.screenscraper.fr)와 [libretro-thumbnails](https://github.com/libretro-thumbnails/libretro-thumbnails)를 씁니다.
 
 ---

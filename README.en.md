@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/brand/nori_header_en.png" alt="Nori — an Android emulation frontend for retro handhelds" width="100%">
+  <img src="docs/brand/nori_banner.png" alt="Nori your retro games" width="100%">
 </p>
 
 <p align="center">
@@ -25,13 +25,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=uuzb58fP-RA"><img src="https://img.youtube.com/vi/uuzb58fP-RA/maxresdefault.jpg" alt="Nori 2-minute intro video (YouTube)" width="70%"></a>
-  <br><a href="https://www.youtube.com/watch?v=uuzb58fP-RA"><b>▶ Watch the 2-minute intro (YouTube)</b></a>
-</p>
-
-<p align="center">
-  <img src="docs/media/nori_roulette_en.gif" alt="Spinning the wheel hard turns it into a roulette that lands on a random game" width="100%">
-  <br><sub>Spin the wheel hard and it turns into a roulette that picks today's game. Real in-app footage.</sub>
+  <a href="https://www.youtube.com/watch?v=jzJU5SB1FAQ"><img src="https://img.youtube.com/vi/jzJU5SB1FAQ/maxresdefault.jpg" alt="Nori 1-minute setup video (YouTube)" width="70%"></a>
+  <br><a href="https://www.youtube.com/watch?v=jzJU5SB1FAQ"><b>▶ Watch the 1-minute setup video (YouTube)</b></a>
 </p>
 
 > [!WARNING]
@@ -367,7 +362,7 @@ Yes. It's designed for landscape and works with touch, but it's most comfortable
 - System logos are used only to identify which system a game belongs to. They are trademarks of Sony, Nintendo, Sega, NEC, Capcom, SNK, Sammy, Atari, Commodore, Sinclair, Coleco, Lexaloffle, the MAME and FinalBurn Neo projects and others, and Nori is not affiliated with them.
 - Default avatars are from [Microsoft Fluent UI Emoji](https://github.com/microsoft/fluentui-emoji) (MIT License).
 - Box art, logos and backgrounds belong to their respective owners.
-- The bundled fonts are under the SIL Open Font License 1.1: [Pretendard](https://github.com/orioncactus/pretendard), [MaruBuri](https://hangeul.naver.com/font) (© NAVER Corporation). The full license text is in the app under Settings → About.
+- The bundled fonts are under the SIL Open Font License 1.1: Paperlogy (© Lee Juim), [IBM Plex Sans KR](https://github.com/IBM/plex) (© IBM Corp.). The full license text is in the app under Settings → About.
 - Artwork downloads use [ScreenScraper](https://www.screenscraper.fr) and [libretro-thumbnails](https://github.com/libretro-thumbnails/libretro-thumbnails).
 
 ---
