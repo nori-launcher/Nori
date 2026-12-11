@@ -50,66 +50,71 @@
 ## Tour
 
 ### Home — pick up where you left off
-Your most recent game sits in the big tile, one press of A away. Play time for the last 30 days and this week's top game are right there too.
+Your most recent game sits in the big tile, one press of A away. Play time for the last 30 days and this week's top game are right there too. Choose the home layout from Dock, Grid and Icons.
 
-![Home](docs/images_en/02_home.png)
+![Home](docs/images_en/home_day.jpg)
 
 ### Browsing — pick a system, pick a game
-Choose a system in the system dock, then a game in the game dock. The game's background and logo fill the screen, and after a moment its preview video starts playing.
+Pick a system on the console screen, then a game on the game screen. The game's background and logo fill the screen, and after a moment its preview video starts playing.
 
-![Browsing](docs/images_en/03_library.png)
+<p align="center">
+  <img src="docs/images_en/console_dock.jpg" alt="Console screen" width="49%">
+  <img src="docs/images_en/game_dock.jpg" alt="Game screen · Dock" width="49%">
+</p>
 
-### Grid theme
-Every tile shows a game's background with its logo, so you see many games at once. Even systems with mixed cover shapes stay tidy. Set 2 to 6 tiles per row in Quick settings.
-
-![Grid theme](docs/images_en/grid.png)
-
-### Four themes
-One tap in Settings changes how you pick games, and each theme has its own background music.
+### Six game themes
+One tap in Settings or Quick settings changes how you pick games, and each theme has its own background music.
 
 | Theme | What it looks like |
 | --- | --- |
-| **Dock** | Clear glass docks, rounded tiles |
-| **Wheel** | Covers along a half-wheel at the bottom, spun with the stick |
-| **List** | Titles on the left; cover, logo and description on the right |
-| **Grid** | A background and logo on every tile; tiles per row in Quick settings |
+| **Dock** | Covers in a row, the selected one steps forward |
+| **Wheel** | Covers on a wheel at the left; developer, release year, genre and description on the right |
+| **List** | Titles on the left; cover and description on the right |
+| **Grid** | A background and logo on every tile, many games at once |
+| **Flix** | Big background and logo with a row of wide cards below |
+| **Scene** | Logo and description above a row of covers, the selected game as the backdrop |
 
-![Themes](docs/images_en/04_styles.png)
+![Game themes](docs/images_en/themes_picker.jpg)
 
-### Wheel — spin it hard for a roulette
-Can't decide what to play? Give the wheel a hard spin. Wherever it stops, you get "🎲 This one today!".
+<p align="center">
+  <img src="docs/images_en/game_wheel.jpg" alt="Wheel theme" width="49%">
+  <img src="docs/images_en/game_list.jpg" alt="List theme" width="49%">
+</p>
 
-![Wheel](docs/images_en/05_wheel.png)
+<p align="center">
+  <img src="docs/images_en/game_grid.jpg" alt="Grid theme" width="49%">
+  <img src="docs/images_en/game_flix.jpg" alt="Flix theme" width="49%">
+</p>
 
-### List — titles on the left, the story on the right
-Great for big libraries. Tall and wide box art both show large, and long descriptions scroll slowly on their own.
+![Scene theme](docs/images_en/game_scene.jpg)
 
-![List](docs/images_en/06_list.png)
+### Day, night and colors
+Day, Night, System or By time. Night comes in navy or OLED black, and the screen can take on a soft tint that follows the time of day. Several bundled fonts, plus your own.
 
-### Themes and colors
-Day, Night, or By time. Night comes in navy or OLED black, and the accent palette comes in Default blue or Neon (blue × red). Five bundled fonts plus your own TTF.
-
-![Themes and colors](docs/images_en/07_colors.png)
+<p align="center">
+  <img src="docs/images_en/home_night.jpg" alt="Night · Home" width="49%">
+  <img src="docs/images_en/console_night.jpg" alt="Night · Console screen" width="49%">
+</p>
 
 ### Achievements and records
-539 built-in achievements (bronze, silver, gold), per-game play time and rankings, and yearly and monthly records. Link your RetroAchievements account and beaten games get a medal.
+539 built-in achievements (bronze, silver, gold and platinum), per-game play time and rankings, and yearly and monthly recaps. Link your RetroAchievements account and beaten games get a medal. When a month ends, last month's recap arrives in the News panel.
 
-![Achievements and records](docs/images_en/08_achievements.png)
-
-### Monthly recap
-When a month ends, last month's story plays out one card at a time. A yearly recap shows up at the end of the year.
-
-![Monthly recap](docs/images_en/09_recap.png)
+![Achievements](docs/images_en/ach_list.jpg)
 
 ### Gamepad-first
-Search by Korean initial consonants or the alphabet, an R2 quick panel (clock, battery, volume, today's play), an L2 button guide and an idle screen. Every button can be remapped in Settings.
+Search with Nori's own on-screen keyboard (Korean initial consonants work too), SELECT for Quick settings, R2 for the News panel, and an idle screen where game art drifts by. Every button can be remapped in Settings.
 
-![Handy features](docs/images_en/10_handy.png)
+![Search](docs/images_en/search.jpg)
+
+<p align="center">
+  <img src="docs/images_en/quick_settings.jpg" alt="Quick settings" width="49%">
+  <img src="docs/images_en/notify_panel.jpg" alt="News panel" width="49%">
+</p>
 
 ### Per-game options
-X opens the menu and Y opens details: favorite, mark as beaten, use a different emulator for just this game, pick box art, logo, background or video yourself, or hide the game.
+Press START on a game to open the game menu: play history, metadata (box art, logo, background, video), a different emulator for just this game, or hide it. X adds a favorite and Y browses by genre.
 
-![Game menu](docs/images_en/11_game_menu.png)
+![Game menu](docs/images_en/game_menu.jpg)
 
 ---
 
@@ -269,7 +274,7 @@ Loose game folders and `.exe` files aren't supported. The `pc` folder is for MS-
 
 ## Systems and emulators
 
-![Supported systems](docs/images_en/12_setup.png)
+![Supported systems](docs/images_en/setup_3.jpg)
 
 | System | Emulators that work out of the box |
 | --- | --- |

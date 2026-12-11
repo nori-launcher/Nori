@@ -48,66 +48,71 @@
 ## 둘러보기
 
 ### 홈 — 켜자마자, 하던 게임으로
-가장 최근에 한 게임이 큰 칸에 걸려 있어 A 한 번이면 이어서 합니다. 지난 30일 플레이 시간과 이번 주 1위 게임도 한눈에 보입니다.
+가장 최근에 한 게임이 큰 칸에 걸려 있어 A 한 번이면 이어서 합니다. 지난 30일 플레이 시간과 이번 주 1위 게임도 한눈에 보입니다. 홈 모양은 Dock · Grid · Icons 중에서 고릅니다.
 
-![홈](docs/images/02_home.png)
+![홈](docs/images/home_day.jpg)
 
 ### 게임 고르기 — 기기를 고르고, 게임을 고르고
-기기 독에서 기기를, 게임 독에서 게임을 고릅니다. 고른 게임의 배경과 로고가 화면을 가득 채우고, 잠시 머물면 미리보기 영상이 흐릅니다.
+콘솔 화면에서 기기를, 게임 화면에서 게임을 고릅니다. 고른 게임의 배경과 로고가 화면을 가득 채우고, 잠시 머물면 미리보기 영상이 흐릅니다.
 
-![게임 고르기](docs/images/03_library.png)
+<p align="center">
+  <img src="docs/images/console_dock.jpg" alt="콘솔 화면" width="49%">
+  <img src="docs/images/game_dock.jpg" alt="게임 화면 · Dock" width="49%">
+</p>
 
-### Grid 테마
-칸마다 게임 배경에 로고를 얹어 여러 게임을 한 화면에 보여 줍니다. 표지 모양이 제각각인 기기도 칸이 고르게 정리됩니다. 한 줄 칸 수는 빠른 설정에서 2~6칸으로 바꿉니다.
-
-![Grid 테마](docs/images/grid.png)
-
-### 테마 네 가지
-설정에서 카드 하나만 누르면 게임 고르는 화면이 바뀝니다. 테마마다 어울리는 배경음악도 따로 붙어 있습니다.
+### 게임 테마 여섯 가지
+설정이나 빠른 설정에서 카드 하나만 누르면 게임 고르는 화면이 바뀝니다. 테마마다 어울리는 배경음악도 따로 붙어 있습니다.
 
 | 테마 | 특징 |
 | --- | --- |
-| **Dock** | 맑은 유리 독, 둥근 칸 |
-| **Wheel** | 화면 아래 반원 휠에 표지가 늘어서고, 스틱으로 돌려 고름 |
-| **List** | 왼쪽에 제목 목록, 오른쪽에 표지·로고·게임 설명 |
-| **Grid** | 칸마다 게임 배경과 로고, 한 줄 칸 수는 빠른 설정에서 |
+| **Dock** | 표지가 한 줄로 늘어서고, 고른 표지가 크게 앞으로 |
+| **Wheel** | 왼쪽 휠에 표지가 늘어서고, 오른쪽에 개발사·발매·장르와 게임 설명 |
+| **List** | 왼쪽에 제목 목록, 오른쪽에 표지·게임 설명 |
+| **Grid** | 칸마다 게임 배경과 로고, 여러 게임을 한눈에 |
+| **Flix** | 큰 배경과 로고, 아래에 가로 카드 한 줄 |
+| **Scene** | 로고와 설명 아래로 표지가 한 줄, 고른 게임은 배경 그림으로 |
 
-![테마](docs/images/04_styles.png)
+![게임 테마 고르기](docs/images/themes_picker.jpg)
 
-### 휠 — 세게 돌리면 룰렛
-뭘 할지 모르겠는 날엔 휠을 힘껏 돌려 보세요. 멈춘 자리에 「오늘은 이 게임!」이 뜹니다.
+<p align="center">
+  <img src="docs/images/game_wheel.jpg" alt="Wheel 테마" width="49%">
+  <img src="docs/images/game_list.jpg" alt="List 테마" width="49%">
+</p>
 
-![Wheel 테마](docs/images/05_wheel.png)
+<p align="center">
+  <img src="docs/images/game_grid.jpg" alt="Grid 테마" width="49%">
+  <img src="docs/images/game_flix.jpg" alt="Flix 테마" width="49%">
+</p>
 
-### 목록 — 제목은 왼쪽, 이야기는 오른쪽
-게임이 많아도 한눈에 보입니다. 세로형·가로형 표지 모두 크게 보이고, 게임 설명은 길면 저절로 천천히 내려갑니다.
-
-![List 테마](docs/images/06_list.png)
+![Scene 테마](docs/images/game_scene.jpg)
 
 ### 낮·밤 화면과 색
-낮 · 밤 · 시간 따라. 밤 색은 남색과 OLED 블랙 중에 고르고, 색상 팔레트는 기본 파랑과 네온(파랑×빨강)이 있습니다. 글꼴 다섯 가지에 내 TTF 글꼴도 쓸 수 있습니다.
+낮 · 밤 · 시스템 · 시간대 중에서 고릅니다. 밤 색은 남색과 OLED 블랙, 시간대마다 화면 빛이 옅게 바뀌는 설정도 있습니다. 글꼴은 여러 가지에 내 글꼴도 쓸 수 있습니다.
 
-![낮·밤 화면과 색](docs/images/07_colors.png)
+<p align="center">
+  <img src="docs/images/home_night.jpg" alt="밤 화면 · 홈" width="49%">
+  <img src="docs/images/console_night.jpg" alt="밤 화면 · 콘솔" width="49%">
+</p>
 
 ### 업적과 기록
-업적 539개(동·은·금), 게임별 플레이 시간과 순위, 해마다·달마다 기록이 쌓입니다. RetroAchievements 계정을 연결하면 클리어한 게임에 메달이 붙습니다.
+업적 539개(동·은·금·플래티넘), 게임별 플레이 시간과 순위, 해마다·달마다 결산이 쌓입니다. RetroAchievements 계정을 연결하면 클리어한 게임에 메달이 붙습니다. 달이 바뀌면 지난달 결산이 알림 패널에 옵니다.
 
-![업적과 기록](docs/images/08_achievements.png)
-
-### 이달의 노리 — 한 달이 끝나면, 나만의 결산
-달이 바뀌면 지난달 이야기가 한 장씩 넘어갑니다. 연말에는 한 해 결산도 나옵니다.
-
-![이달의 노리](docs/images/09_recap.png)
+![업적](docs/images/ach_list.jpg)
 
 ### 패드 하나로 끝까지
-초성 찾기(ㅍㅍ → 파이널 판타지), R2 빠른 창(시계·배터리·소리·오늘 플레이), L2 버튼 안내, 대기 화면. 단추가 하는 일은 설정에서 바꿀 수 있습니다.
+초성 찾기(ㅍㅍ → 파이널 판타지)와 노리 자판, SELECT 빠른 설정, R2 알림 패널, 가만히 두면 게임 그림이 흐르는 대기 화면까지 패드로 다 됩니다. 단추가 하는 일은 설정에서 바꿀 수 있습니다.
 
-![편의 기능](docs/images/10_handy.png)
+![찾기](docs/images/search.jpg)
+
+<p align="center">
+  <img src="docs/images/quick_settings.jpg" alt="빠른 설정" width="49%">
+  <img src="docs/images/notify_panel.jpg" alt="알림 패널" width="49%">
+</p>
 
 ### 게임마다 내 마음대로
-X는 메뉴, Y는 상세입니다. 즐겨찾기, 클리어 표시, 이 게임만 에뮬레이터 바꾸기, 표지·로고·배경·영상 직접 고르기, 숨기기를 할 수 있습니다.
+게임을 고른 채 START 를 누르면 게임 메뉴가 열립니다. 플레이 기록, 표지·로고·배경·영상 같은 메타데이터 관리, 이 게임만 에뮬레이터 바꾸기와 숨기기를 할 수 있습니다. X 는 즐겨찾기, Y 는 장르별로 보기입니다.
 
-![게임 메뉴](docs/images/11_game_menu.png)
+![게임 메뉴](docs/images/game_menu.jpg)
 
 ---
 
@@ -265,7 +270,7 @@ Roms/arcade/fbneo/gunbird.zip    ← FinalBurn Neo 칸
 
 ## 지원 기기와 에뮬레이터
 
-![지원 기기](docs/images/12_setup.png)
+![지원 기기](docs/images/setup_3.jpg)
 
 | 기기 | 바로 연결되는 에뮬레이터 |
 | --- | --- |
