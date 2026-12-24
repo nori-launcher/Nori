@@ -50,7 +50,7 @@
 ## Tour
 
 ### Home — pick up where you left off
-Your most recent game sits in the big tile, one press of A away. Play time for the last 30 days and this week's top game are right there too. Choose the home layout from Dock, Grid and Icons.
+Your most recent game sits in the big tile, one press of A away. Monthly Nori, your most played games this month, and this week's top game are right there too. Choose the home layout from Dock, Grid and Icons.
 
 ![Home](docs/images_en/home_day.jpg)
 
@@ -62,7 +62,7 @@ Pick a system on the console screen, then a game on the game screen. The game's 
   <img src="docs/images_en/game_dock.jpg" alt="Game screen · Dock" width="49%">
 </p>
 
-### Six game themes
+### Game themes
 One tap in Settings or Quick settings changes how you pick games, and each theme has its own background music.
 
 | Theme | What it looks like |
@@ -72,7 +72,6 @@ One tap in Settings or Quick settings changes how you pick games, and each theme
 | **List** | Titles on the left; cover and description on the right |
 | **Grid** | A background and logo on every tile, many games at once |
 | **Flix** | Big background and logo with a row of wide cards below |
-| **Scene** | Logo and description above a row of covers, the selected game as the backdrop |
 
 ![Game themes](docs/images_en/themes_picker.jpg)
 
@@ -86,8 +85,6 @@ One tap in Settings or Quick settings changes how you pick games, and each theme
   <img src="docs/images_en/game_flix.jpg" alt="Flix theme" width="49%">
 </p>
 
-![Scene theme](docs/images_en/game_scene.jpg)
-
 ### Day, night and colors
 Day, Night, System or By time. Night comes in navy or OLED black, and the screen can take on a soft tint that follows the time of day. Several bundled fonts, plus your own.
 
@@ -97,7 +94,7 @@ Day, Night, System or By time. Night comes in navy or OLED black, and the screen
 </p>
 
 ### Achievements and records
-539 built-in achievements (bronze, silver, gold and platinum), per-game play time and rankings, and yearly and monthly recaps. Link your RetroAchievements account and beaten games get a medal. When a month ends, last month's recap arrives in the News panel.
+544 built-in achievements (bronze, silver, gold and platinum), per-game play time and rankings, and yearly and monthly recaps. Link your RetroAchievements account and beaten games get a medal. When a month ends, last month's recap arrives in the News panel.
 
 ![Achievements](docs/images_en/ach_list.jpg)
 
@@ -141,19 +138,22 @@ The app follows your device language. To switch, go to Settings → General → 
 ### 1. First launch
 A short setup runs the first time you open Nori.
 
-1. **Start** — the welcome screen. Press any button to continue.
-2. **ROM folder** — pick the folder with your games, split into system folders like `ps2`, `psp`, `snes`. (See [Folder layout](#folder-layout).)
-3. **Metadata folder** — if you keep box art, logos and backgrounds in a separate folder, pick it here. Coming from ES-DE? Pick the **ES-DE folder** and Nori brings in your media plus the game names and descriptions. You can skip this step.
+1. **Language** — choose English or Korean.
+2. **Data access** — turn on usage access so Nori knows right away when a game closes.
+3. **ROM folder** — pick the folder with your games, split into system folders like `ps2`, `psp`, `snes`. (See [Folder layout](#folder-layout).)
+4. **Metadata folder** — if you keep box art, logos and backgrounds in a separate folder, pick it here. Coming from ES-DE? Pick the **ES-DE folder** and Nori brings in your media plus the game names and descriptions. You can skip this step.
+5. **Connect accounts** — ScreenScraper, SteamGridDB and RetroAchievements. Optional.
+6. **Connect emulators** — choose or download an emulator for each system Nori found.
 
 > [!TIP]
-> You can change these folders anytime in Settings → Games → Artwork folders.
+> You can change these folders anytime in Settings → Metadata → External folders.
 
 ### 2. Worth doing next
-- **Set up emulators** — in the system dock, select a system and press **X** to choose which emulator opens it. If a game won't start, check this first.
-- **Fill missing art** — Settings → Games → **Fill missing art** finds box art, logos, backgrounds, videos and descriptions on ScreenScraper and the libretro repository, and saves them next to your ROMs.
-- **Choose a theme** — Settings → Display → Theme: Dock, Wheel, List or Grid. Day and night, colors, fonts and text size are here too.
-- **Link RetroAchievements** — Settings → Profile → Linked services: enter your username and Web API key and beaten games get a medal. Find your key near the bottom of [retroachievements.org/settings](https://retroachievements.org/settings).
-- **Remap buttons** — want a Nintendo-style layout (A and B swapped)? Change it in Settings → Controller.
+- **Set up emulators** — on the console screen, select a system and press **START** to choose which emulator opens it. Settings → Games → Emulators per system works too. If a game won't start, check this first.
+- **Fill missing art** — Settings → Metadata → Scraping → **Start scraping** finds box art, logos, backgrounds, videos and descriptions on ScreenScraper and the libretro repository, and saves them next to your ROMs.
+- **Choose a theme** — Settings → Themes: Dock, Wheel, List, Grid or Flix. Day and night, colors, fonts and text size are in Settings → Display.
+- **Link RetroAchievements** — Settings → Account → Linked services: enter your username and Web API key and beaten games get a medal. Find your key near the bottom of [retroachievements.org/settings](https://retroachievements.org/settings).
+- **Remap buttons** — want a Nintendo-style layout (A and B swapped)? Change it in Settings → General → Buttons.
 
 > [!TIP]
 > Switching devices? Settings → General → Backup → **Export to file** moves your favorites, records and settings.
@@ -179,7 +179,7 @@ Roms/
 - Put artwork next to the ROM with the same name, or in folders such as `covers`, `logos`, `fanart` and `videos`.
 - Pick **ES-DE's `downloaded_media` or Skraper's `media` folder** as the metadata folder and Nori reads it as is.
 - Pick the **ES-DE folder itself** and Nori also reads `gamelist.xml` from `gamelists`, so the names you set there (custom or translated titles) and the descriptions show up as they are. A `gamelist.xml` inside a system folder of your ROM folder works too.
-- No artwork? No problem. Settings → Games → **Fill missing art** downloads it for you.
+- No artwork? No problem. Settings → Metadata → Scraping → **Start scraping** downloads it for you.
 - Tags like `(USA)` or `[v1.1]` are hidden from titles. Multi-disc games (`.m3u`) and `.cue`+`.bin` show up as a single entry.
 
 <details>
@@ -204,13 +204,18 @@ Roms/
 | Game Boy Advance | `gba` |
 | Game Boy Color | `gbc` |
 | Game Boy | `gb` |
+| Game & Watch | `gameandwatch` `gw` `gamewatch` |
 | Super Famicom / SNES | `snes` `sfc` `superfamicom` |
 | Famicom / NES | `nes` `fc` `famicom` |
 | Sega Saturn | `saturn` `ss` `segasaturn` |
 | Dreamcast | `dreamcast` `dc` |
 | Mega Drive / Genesis | `md` `genesis` `megadrive` |
+| Mega-CD / Sega CD | `megacd` `segacd` `mcd` |
+| Super 32X | `sega32x` `32x` `super32x` |
 | PC Engine | `pce` `pcengine` `tg16` |
 | PC Engine CD | `pcecd` `pcenginecd` `tgcd` `turbografxcd` |
+| PC-FX | `pcfx` `pc-fx` |
+| Neo Geo CD | `neocd` `neogeocd` `ngcd` |
 | Master System | `mastersystem` `sms` `segamastersystem` `mark3` |
 | Game Gear | `gamegear` `gg` |
 | Neo Geo Pocket | `ngp` `neogeopocket` |
@@ -279,7 +284,7 @@ Loose game folders and `.exe` files aren't supported. The `pc` folder is for MS-
 | System | Emulators that work out of the box |
 | --- | --- |
 | PS2 | NetherSX2 / AetherSX2, ARMSX2, Play!, EmuCoreX |
-| PS3 | aPS3e, aPS3e Premium, EmuCoreC |
+| PS3 | aPS3e, aPS3e Premium, ARMSX3, EmuCoreC |
 | PSP | PPSSPP, PPSSPP Gold |
 | PS Vita | Vita3K |
 | PS1 | DuckStation, ePSXe, FPse, FPseNG, ARMSX1 |
@@ -303,7 +308,7 @@ Loose game folders and `.exe` files aren't supported. The `pc` folder is for MS-
 
 - **Nori supports the Xbox emulator [hakuX](https://github.com/rfandango/hakuX).** Put `.iso` or `.xiso` files in the `xbox` folder, choose hakuX as the emulator for Xbox, and games open directly.
 - For an emulator that isn't listed, use "Choose another app" in the picker. "System default" asks which app to open each time.
-- To open just one game with a different emulator: game menu (X) → "Emulator for this game only".
+- To open just one game with a different emulator: game menu (START) → Edit → Emulator.
 - Android apps (JoiPlay, regular games) can be added to the "Android" group and launched alongside everything else.
 
 ## Buttons
@@ -312,14 +317,16 @@ Loose game folders and `.exe` files aren't supported. The `pc` folder is for MS-
 | --- | --- |
 | A | Select · open · start |
 | B | Back (from a game list to the system list) |
-| X | Menu (favorite · beaten · emulator · artwork · hide) |
-| Y | Details (system · file · play time) |
-| L / R | Switch between Home · Games · Achievements · Settings (switch systems inside a game list) |
-| SELECT | Search (Korean initials · alphabet) |
-| L2 | Button guide |
-| R2 | Quick panel (clock · volume · today) |
-| R3 | Idle screen |
-| START | Settings |
+| X | Favorite |
+| Y | Browse by genre |
+| L / R | Previous · next tab (switch systems inside a game list) |
+| START | Game menu (choose an emulator on the console screen) |
+| SELECT | Quick settings |
+| L2 | Sort games |
+| R2 | News |
+| R3 | Screensaver |
+
+To search, tap the magnifier at the top of the screen, or press up on the D-pad to reach it.
 
 ## FAQ
 
@@ -332,13 +339,13 @@ Yes, it's free.
 <details>
 <summary><b>A game won't start.</b></summary>
 
-Check that the system has an emulator set: in the system dock, select the system and press **X**. For RetroArch, download the core you need inside RetroArch first.
+Check that the system has an emulator set: on the console screen, select the system and press **START**. For RetroArch, download the core you need inside RetroArch first.
 </details>
 
 <details>
 <summary><b>Box art doesn't show up.</b></summary>
 
-Make sure the artwork has the same name as the ROM (case and bracket tags are ignored). If there is no artwork at all, use Settings → Games → **Fill missing art**. It works best when ROM file names are close to the original English titles.
+Make sure the artwork has the same name as the ROM (case and bracket tags are ignored). If there is no artwork at all, use Settings → Metadata → Scraping → **Start scraping**. It works best when ROM file names are close to the original English titles.
 </details>
 
 <details>

@@ -48,7 +48,7 @@
 ## 둘러보기
 
 ### 홈 — 켜자마자, 하던 게임으로
-가장 최근에 한 게임이 큰 칸에 걸려 있어 A 한 번이면 이어서 합니다. 지난 30일 플레이 시간과 이번 주 1위 게임도 한눈에 보입니다. 홈 모양은 Dock · Grid · Icons 중에서 고릅니다.
+가장 최근에 한 게임이 큰 칸에 걸려 있어 A 한 번이면 이어서 합니다. 이번 달 많이 한 게임을 모은 Monthly Nori와 이번 주 1위 게임도 한눈에 보입니다. 홈 모양은 Dock · Grid · Icons 중에서 고릅니다.
 
 ![홈](docs/images/home_day.jpg)
 
@@ -60,7 +60,7 @@
   <img src="docs/images/game_dock.jpg" alt="게임 화면 · Dock" width="49%">
 </p>
 
-### 게임 테마 여섯 가지
+### 다양한 게임 테마
 설정이나 빠른 설정에서 카드 하나만 누르면 게임 고르는 화면이 바뀝니다. 테마마다 어울리는 배경음악도 따로 붙어 있습니다.
 
 | 테마 | 특징 |
@@ -70,7 +70,6 @@
 | **List** | 왼쪽에 제목 목록, 오른쪽에 표지·게임 설명 |
 | **Grid** | 칸마다 게임 배경과 로고, 여러 게임을 한눈에 |
 | **Flix** | 큰 배경과 로고, 아래에 가로 카드 한 줄 |
-| **Scene** | 로고와 설명 아래로 표지가 한 줄, 고른 게임은 배경 그림으로 |
 
 ![게임 테마 고르기](docs/images/themes_picker.jpg)
 
@@ -84,8 +83,6 @@
   <img src="docs/images/game_flix.jpg" alt="Flix 테마" width="49%">
 </p>
 
-![Scene 테마](docs/images/game_scene.jpg)
-
 ### 낮·밤 화면과 색
 낮 · 밤 · 시스템 · 시간대 중에서 고릅니다. 밤 색은 남색과 OLED 블랙, 시간대마다 화면 빛이 옅게 바뀌는 설정도 있습니다. 글꼴은 여러 가지에 내 글꼴도 쓸 수 있습니다.
 
@@ -95,7 +92,7 @@
 </p>
 
 ### 업적과 기록
-업적 539개(동·은·금·플래티넘), 게임별 플레이 시간과 순위, 해마다·달마다 결산이 쌓입니다. RetroAchievements 계정을 연결하면 클리어한 게임에 메달이 붙습니다. 달이 바뀌면 지난달 결산이 알림 패널에 옵니다.
+업적 544개(동·은·금·플래티넘), 게임별 플레이 시간과 순위, 해마다·달마다 결산이 쌓입니다. RetroAchievements 계정을 연결하면 클리어한 게임에 메달이 붙습니다. 달이 바뀌면 지난달 결산이 알림 패널에 옵니다.
 
 ![업적](docs/images/ach_list.jpg)
 
@@ -137,22 +134,25 @@
 ### 1. 처음 켤 때
 노리를 처음 켜면 짧은 안내가 나옵니다.
 
-1. **시작** — 노리 소개 화면입니다. 아무 단추나 누르면 넘어갑니다.
-2. **롬 폴더** — 게임 파일이 든 폴더를 고릅니다. 안은 `ps2` `psp` `snes`처럼 기기 이름 폴더로 나눠 둡니다. ([폴더 준비](#폴더-준비) 참고)
-3. **메타데이터 폴더** — 표지·로고·배경 그림을 모아 둔 폴더가 있으면 고릅니다. ES-DE를 쓰셨다면 **ES-DE 폴더**를 고르면 그림·영상과 게임 이름·설명까지 그대로 가져옵니다. 없으면 건너뛰어도 됩니다.
+1. **언어** — 한국어와 English 중에서 고릅니다.
+2. **권한** — 게임이 끝난 때를 바로 알 수 있게 사용 정보 접근을 켭니다.
+3. **롬 폴더** — 게임 파일이 든 폴더를 고릅니다. 안은 `ps2` `psp` `snes`처럼 기기 이름 폴더로 나눠 둡니다. ([폴더 준비](#폴더-준비) 참고)
+4. **메타데이터 폴더** — 표지·로고·배경 그림을 모아 둔 폴더가 있으면 고릅니다. ES-DE를 쓰셨다면 **ES-DE 폴더**를 고르면 그림·영상과 게임 이름·설명까지 그대로 가져옵니다. 없으면 건너뛰어도 됩니다.
+5. **계정 연동** — ScreenScraper, SteamGridDB, RetroAchievements를 연결합니다. 건너뛰어도 됩니다.
+6. **에뮬레이터 연결** — 찾은 기기마다 게임을 열 에뮬레이터를 고르거나 받습니다.
 
 > [!TIP]
-> 고른 폴더는 언제든 설정 → 게임 → 그림 폴더에서 바꿀 수 있습니다.
+> 고른 폴더는 언제든 설정 → 메타데이터 → 외부 폴더에서 바꿀 수 있습니다.
 
 ### 2. 처음 켠 다음에 해 두면 좋은 것
-- **에뮬레이터 연결** — 게임 화면의 기기 독에서 기기를 고른 채 **X**를 누르고, 그 기기를 열 에뮬레이터를 고릅니다. 게임이 안 켜지면 먼저 여기를 확인하세요.
-- **빈 그림 채우기** — 설정 → 게임 → **「빈 그림 받기」**를 누르면 ScreenScraper와 libretro 저장소에서 표지·로고·배경·영상·설명을 찾아 롬 옆에 저장합니다.
-- **테마 고르기** — 설정 → 디스플레이 → 테마에서 Dock·Wheel·List·Grid 중 하나를 고릅니다. 낮·밤 화면, 색, 글꼴, 글자 크기도 여기 있습니다.
-- **RetroAchievements 연결** — 설정 → 프로필 → 외부 서비스 연결에서 계정 이름과 웹 API 키를 넣으면 클리어한 게임에 메달이 붙습니다. 키는 [retroachievements.org/settings](https://retroachievements.org/settings) 아래쪽에 있습니다.
-- **단추 바꾸기** — 닌텐도식 배치(A·B 자리 바꿈)를 원하면 설정 → 패드에서 바꿉니다.
+- **에뮬레이터 연결** — 콘솔 화면에서 기기를 고른 채 **START**를 누르고, 그 기기를 열 에뮬레이터를 고릅니다. 설정 → 게임 → 기기별 에뮬레이터에서도 바꿀 수 있습니다. 게임이 안 켜지면 먼저 여기를 확인하세요.
+- **빈 그림 채우기** — 설정 → 메타데이터 → 스크래핑에서 **「스크래핑 시작」**을 누르면 ScreenScraper와 libretro 저장소에서 표지·로고·배경·영상·설명을 찾아 롬 옆에 저장합니다.
+- **테마 고르기** — 설정 → 테마에서 Dock·Wheel·List·Grid·Flix 중 하나를 고릅니다. 낮·밤 화면, 색, 글꼴, 글자 크기는 설정 → 디스플레이에 있습니다.
+- **RetroAchievements 연결** — 설정 → 계정 → 외부 서비스 연결에서 계정 이름과 웹 API 키를 넣으면 클리어한 게임에 메달이 붙습니다. 키는 [retroachievements.org/settings](https://retroachievements.org/settings) 아래쪽에 있습니다.
+- **단추 바꾸기** — 닌텐도식 배치(A·B 자리 바꿈)를 원하면 설정 → 일반 → 버튼 설정에서 바꿉니다.
 
 > [!TIP]
-> 기기를 바꿀 때는 설정 → 일반 → 백업 → 「파일로 내보내기」로 즐겨찾기·기록·설정을 옮기세요.
+> 기기를 바꿀 때는 설정 → 일반 → 설정 백업 → 「파일로 내보내기」로 즐겨찾기·기록·설정을 옮기세요.
 
 ## 폴더 준비
 
@@ -175,7 +175,7 @@ Roms/
 - 그림은 롬과 같은 이름으로 롬 옆에 두거나, `covers` · `logos` · `fanart` · `videos` 같은 폴더에 넣어도 됩니다.
 - **ES-DE의 `downloaded_media`나 Skraper의 `media` 폴더**를 메타데이터 폴더로 고르면 그대로 읽습니다.
 - **ES-DE 폴더 자체**를 메타데이터 폴더로 고르면 `gamelists`의 `gamelist.xml`도 읽어서, 거기 적은 게임 이름(예: 「(한) 드래곤 퀘스트 VIII」)과 게임 설명이 그대로 뜹니다. 롬 폴더의 기기 폴더에 둔 `gamelist.xml`도 읽습니다.
-- 그림이 없어도 괜찮습니다. 설정 → 게임 → **「빈 그림 받기」**를 누르면 ScreenScraper와 libretro 저장소에서 표지·로고·배경·영상·설명을 찾아 롬 옆에 저장합니다.
+- 그림이 없어도 괜찮습니다. 설정 → 메타데이터 → 스크래핑에서 **「스크래핑 시작」**을 누르면 ScreenScraper와 libretro 저장소에서 표지·로고·배경·영상·설명을 찾아 롬 옆에 저장합니다.
 - 제목의 `(Korea)` `[v1.1]` 같은 꼬리표는 떼고 보여 줍니다. 여러 장 디스크(`.m3u`)와 `.cue`+`.bin`은 하나로 묶어 보입니다.
 
 <details>
@@ -200,13 +200,18 @@ Roms/
 | Game Boy Advance | `gba` |
 | Game Boy Color | `gbc` |
 | Game Boy | `gb` |
+| Game & Watch | `gameandwatch` `gw` `gamewatch` |
 | Super Famicom | `snes` `sfc` `superfamicom` |
 | Famicom | `nes` `fc` `famicom` |
 | Sega Saturn | `saturn` `ss` `segasaturn` |
 | Dreamcast | `dreamcast` `dc` |
 | Mega Drive | `md` `genesis` `megadrive` |
+| Mega-CD | `megacd` `segacd` `mcd` |
+| Super 32X | `sega32x` `32x` `super32x` |
 | PC Engine | `pce` `pcengine` `tg16` |
 | PC Engine CD | `pcecd` `pcenginecd` `tgcd` `turbografxcd` |
+| PC-FX | `pcfx` `pc-fx` |
+| Neo Geo CD | `neocd` `neogeocd` `ngcd` |
 | Master System | `mastersystem` `sms` `segamastersystem` `mark3` |
 | Game Gear | `gamegear` `gg` |
 | Neo Geo Pocket | `ngp` `neogeopocket` |
@@ -275,7 +280,7 @@ Roms/arcade/fbneo/gunbird.zip    ← FinalBurn Neo 칸
 | 기기 | 바로 연결되는 에뮬레이터 |
 | --- | --- |
 | PS2 | NetherSX2 / AetherSX2, ARMSX2, Play!, EmuCoreX |
-| PS3 | aPS3e, aPS3e Premium, EmuCoreC |
+| PS3 | aPS3e, aPS3e Premium, ARMSX3, EmuCoreC |
 | PSP | PPSSPP, PPSSPP Gold |
 | PS Vita | Vita3K |
 | PS1 | DuckStation, ePSXe, FPse, FPseNG, ARMSX1 |
@@ -300,7 +305,7 @@ Roms/arcade/fbneo/gunbird.zip    ← FinalBurn Neo 칸
 
 - **Xbox 에뮬레이터 [hakuX](https://github.com/rfandango/hakuX)를 지원합니다.** `xbox` 폴더에 `.iso`나 `.xiso` 파일을 넣고, Xbox 칸의 에뮬레이터를 hakuX로 고르면 바로 켜집니다.
 - 목록에 없는 에뮬레이터는 고르기 창의 「다른 앱 직접 고르기」로 정합니다. 「시스템 기본」은 실행할 때마다 열 앱을 묻습니다.
-- 게임 하나만 다른 에뮬레이터로 열고 싶으면 게임 메뉴(X) → 「이 게임만 에뮬레이터 바꾸기」.
+- 게임 하나만 다른 에뮬레이터로 열고 싶으면 게임 메뉴(START) → 편집 → 에뮬레이터.
 - 안드로이드 앱(조이플레이, 일반 게임 앱)도 「Android」 묶음에 넣어 같이 띄울 수 있습니다.
 
 ## 버튼
@@ -309,14 +314,16 @@ Roms/arcade/fbneo/gunbird.zip    ← FinalBurn Neo 칸
 | --- | --- |
 | A | 고르기 · 열기 · 시작 |
 | B | 취소 (게임 목록에서 기기 목록으로) |
-| X | 메뉴 (즐겨찾기 · 클리어 · 에뮬레이터 · 그림 · 숨기기) |
-| Y | 상세 (기기 · 파일 · 플레이 시간) |
-| L / R | 홈 · 게임 · 업적 · 설정 넘기기 (게임 목록에서는 기기 넘기기) |
-| SELECT | 게임 찾기 (초성 · 알파벳) |
-| L2 | 버튼 안내 |
-| R2 | 빠른 창 (시계 · 소리 · 오늘) |
+| X | 즐겨찾기 |
+| Y | 장르별로 보기 |
+| L / R | 왼쪽 탭 · 오른쪽 탭 (게임 목록에서는 기기 넘기기) |
+| START | 게임 메뉴 (콘솔 화면에서는 에뮬레이터 고르기) |
+| SELECT | 빠른 설정 |
+| L2 | 게임 정렬 |
+| R2 | 알림 |
 | R3 | 대기 화면 바로 띄우기 |
-| START | 설정 |
+
+게임 찾기는 화면 위 돋보기를 누르거나, 방향키 위로 돋보기에 가서 엽니다.
 
 ## 자주 묻는 질문
 
@@ -329,13 +336,13 @@ Roms/arcade/fbneo/gunbird.zip    ← FinalBurn Neo 칸
 <details>
 <summary><b>게임이 안 켜져요.</b></summary>
 
-그 기기에 에뮬레이터가 연결돼 있는지 확인하세요. 게임 화면의 기기 독에서 기기를 고른 채 **X**를 누르면 고를 수 있습니다. RetroArch는 쓰려는 코어를 RetroArch 안에서 먼저 받아 두어야 합니다.
+그 기기에 에뮬레이터가 연결돼 있는지 확인하세요. 콘솔 화면에서 기기를 고른 채 **START**를 누르면 고를 수 있습니다. RetroArch는 쓰려는 코어를 RetroArch 안에서 먼저 받아 두어야 합니다.
 </details>
 
 <details>
 <summary><b>표지가 안 나와요.</b></summary>
 
-그림 이름이 롬 이름과 같은지 확인하세요. 대소문자와 괄호 꼬리표는 무시합니다. 그림이 아예 없으면 설정 → 게임 → 「빈 그림 받기」를 누르세요. 롬 파일 이름이 원래 영어 이름에 가까울수록 잘 찾습니다.
+그림 이름이 롬 이름과 같은지 확인하세요. 대소문자와 괄호 꼬리표는 무시합니다. 그림이 아예 없으면 설정 → 메타데이터 → 스크래핑에서 「스크래핑 시작」을 누르세요. 롬 파일 이름이 원래 영어 이름에 가까울수록 잘 찾습니다.
 </details>
 
 <details>
