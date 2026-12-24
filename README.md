@@ -26,8 +26,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=z0P6WUhv2ws"><img src="https://img.youtube.com/vi/z0P6WUhv2ws/maxresdefault.jpg" alt="Nori 소개 영상 (유튜브)" width="70%"></a>
-  <br><a href="https://www.youtube.com/watch?v=z0P6WUhv2ws"><b>▶ 소개 영상 보기 (유튜브)</b></a> · <a href="https://www.youtube.com/watch?v=8sUa3aGm88g"><b>1분 세팅 영상</b></a>
+  <a href="https://www.youtube.com/watch?v=4dwLqnvhtNo"><img src="https://img.youtube.com/vi/4dwLqnvhtNo/maxresdefault.jpg" alt="Nori 소개 영상 (유튜브)" width="70%"></a>
+  <br><a href="https://www.youtube.com/watch?v=4dwLqnvhtNo"><b>▶ 소개 영상 보기 (유튜브)</b></a> · <a href="https://www.youtube.com/watch?v=8sUa3aGm88g"><b>1분 세팅 영상</b></a>
 </p>
 
 > [!WARNING]
