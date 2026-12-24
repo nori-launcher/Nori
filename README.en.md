@@ -25,8 +25,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=jzJU5SB1FAQ"><img src="https://img.youtube.com/vi/jzJU5SB1FAQ/maxresdefault.jpg" alt="Nori 1-minute setup video (YouTube)" width="70%"></a>
-  <br><a href="https://www.youtube.com/watch?v=jzJU5SB1FAQ"><b>▶ Watch the 1-minute setup video (YouTube)</b></a>
+  <a href="https://www.youtube.com/watch?v=z0P6WUhv2ws"><img src="https://img.youtube.com/vi/z0P6WUhv2ws/maxresdefault.jpg" alt="Nori full presentation (YouTube)" width="70%"></a>
+  <br><a href="https://www.youtube.com/watch?v=z0P6WUhv2ws"><b>▶ Watch the full presentation (YouTube)</b></a> · <a href="https://www.youtube.com/watch?v=jzJU5SB1FAQ"><b>1-minute setup video</b></a>
 </p>
 
 > [!WARNING]
