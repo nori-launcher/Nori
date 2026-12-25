@@ -1,13 +1,21 @@
 {
   "notices": [
     {
-      "id": "2026-11-10-061",
-      "date": "2026-11-10",
-      "until": "2026-11-30",
-      "title_ko": "0.6.1 업데이트 안내",
-      "title_en": "About 0.6.1",
-      "body_ko": "조작 방법 변경\n\n• START/L2 (Nori 로고 터치) : 빠른 설정\n• R2 (프로필 터치) : 알림 패널\n• SELECT (돋보기 터치) : 검색창",
-      "body_en": "Controls have changed\n\n• START/L2 (tap the Nori logo) : Quick settings\n• R2 (tap your profile) : Notifications\n• SELECT (tap the magnifier) : Search"
+      "id": "2026-12-26-088",
+      "date": "2026-12-26",
+      "until": "2027-01-10",
+      "title_ko": "0.8.8 업데이트 안내",
+      "title_en": "About 0.8.8",
+      "body_ko": "알림 패널과 배경음악이 새로워졌습니다\n\n• 알림 패널 : 프로필, 알림, 최근 게임을 한곳에 표시\n• 배경음악 : Breeze, Stroll, Picnic 3곡 추가\n• 듀얼 스크린 : Flix 테마의 작은 화면을 한 줄 또는 두 줄로 선택\n• 월간 결산 : 닫기 단추 추가",
+      "body_en": "A new notification panel and new background music\n\n• Notification panel : Your profile, news and recent games in one place\n• Background music : Three new tracks, Breeze, Stroll and Picnic\n• Dual screen : One row or two rows on the small screen in the Flix theme\n• Monthly recap : Added a close button"
+    },
+    {
+      "id": "2026-12-25-about",
+      "date": "2026-12-25",
+      "title_ko": "Nori 이용 안내",
+      "title_en": "About Nori",
+      "body_ko": "Nori를 이용해 주셔서 감사합니다\n\n• 공식 사이트 : playnori.app\n• 디스코드 : discord.gg/uzNxETMUdH\n\nNori는 무료 런처이며 게임 파일과 에뮬레이터는 포함되어 있지 않습니다\n설치 파일은 공식 사이트와 공식 깃허브에서만 받아 주시기 바랍니다",
+      "body_en": "Thank you for using Nori\n\n• Website : playnori.app\n• Discord : discord.gg/uzNxETMUdH\n\nNori is a free launcher. Games and emulators are not included\nPlease download Nori only from the official website or the official GitHub page"
     }
   ]
 }
