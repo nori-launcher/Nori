@@ -1,13 +1,13 @@
 {
   "notices": [
     {
-      "id": "2026-12-26-088",
-      "date": "2026-12-26",
-      "until": "2027-01-10",
-      "title_ko": "0.8.8 업데이트 안내",
-      "title_en": "About 0.8.8",
-      "body_ko": "알림 패널과 배경음악이 새로워졌습니다\n\n• 알림 패널 : 프로필, 알림, 최근 게임을 한곳에 표시\n• 배경음악 : Breeze, Stroll, Picnic 3곡 추가\n• 듀얼 스크린 : Flix 테마의 작은 화면을 한 줄 또는 두 줄로 선택\n• 월간 결산 : 닫기 단추 추가",
-      "body_en": "A new notification panel and new background music\n\n• Notification panel : Your profile, news and recent games in one place\n• Background music : Three new tracks, Breeze, Stroll and Picnic\n• Dual screen : One row or two rows on the small screen in the Flix theme\n• Monthly recap : Added a close button"
+      "id": "2026-12-27-089",
+      "date": "2026-12-27",
+      "until": "2027-01-11",
+      "title_ko": "0.8.9 업데이트 안내",
+      "title_en": "About 0.8.9",
+      "body_ko": "홈 화면이 새로워졌습니다\n\n• 홈 타일 : 길게 눌러 자유롭게 이동, 움직이는 GIF 지원\n• 버튼 스타일 : Nintendo와 XBOX 중 선택\n• 에뮬레이터 : Banana Native, Fractal, WatermelonU 지원\n• 내 음악 폴더 : 랜덤 또는 순서대로 재생",
+      "body_en": "A refreshed home screen\n\n• Home tiles : Hold a tile to move it anywhere, animated GIFs supported\n• Button style : Nintendo or XBOX\n• Emulators : Added Banana Native, Fractal and WatermelonU\n• My music folder : Play at random or in order"
     },
     {
       "id": "2026-12-25-about",

@@ -292,8 +292,8 @@ Loose game folders and `.exe` files aren't supported. The `pc` folder is for MS-
 | Xbox | hakuX, X1 BOX, Xenra |
 | Xbox 360 | aX360e, XenDroid, Xenra |
 | GameCube · Wii | Dolphin, Dolphin MMJR |
-| Wii U | Cemu |
-| Switch | Eden, Kenji-NX, Skyline |
+| Wii U | Cemu, Fractal, WatermelonU |
+| Switch | Eden, Kenji-NX, Skyline, Banana Native |
 | 3DS | Azahar, AzaharPlus, Lime3DS, Citra, Mandarine, Panda3DS |
 | NDS | melonDS, DraStic, WatermelonDS, SeedlessDS, NooDS, SkyEmu |
 | N64 | M64Plus FZ, Mupen64Plus AE |
