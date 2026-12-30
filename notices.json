@@ -1,6 +1,15 @@
 {
   "notices": [
     {
+      "id": "2026-12-30-0901",
+      "date": "2026-12-30",
+      "until": "2027-01-12",
+      "title_ko": "0.9.0.1 핫픽스 안내",
+      "title_en": "About the 0.9.0.1 hotfix",
+      "body_ko": "듀얼 스크린 화면 정리와 버그 수정이 적용되었습니다\n\n• 듀얼 스크린 : 로고, 시계, 프로필을 상단 화면으로 이동, 홈 상단 화면에 바람개비 추가\n• 즐겨찾기 : 해제할 때 확인 창 추가\n• 웹에서 검색 : 고른 커버 대신 옆 그림이 저장되던 문제 수정\n• 홈 콘솔 타일 : PSP, N64 등 어두운 로고가 잘 보이지 않던 문제 수정\n• 듀얼 스크린 : 앱을 켤 때 화면이 번쩍이던 문제 수정\n• RG DDS : 창을 열면 배경음악이 작아지던 문제 수정",
+      "body_en": "Dual screen cleanup and bug fixes\n\n• Dual screen : The logo, clock and profile moved to the top screen, and a pinwheel now spins on the top screen at Home\n• Favorites : Nori now asks before removing a favorite\n• Search the web : Fixed the picture next to the chosen cover being saved instead\n• Home console tiles : Fixed dark logos such as PSP and N64 being hard to see\n• Dual screen : Fixed the screen flashing when Nori starts\n• RG DDS : Fixed background music getting quieter when a window opens"
+    },
+    {
       "id": "2026-12-29-090",
       "date": "2026-12-29",
       "until": "2027-01-12",
