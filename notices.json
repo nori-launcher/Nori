@@ -1,6 +1,15 @@
 {
   "notices": [
     {
+      "id": "2026-12-31-0902",
+      "date": "2026-12-31",
+      "until": "2027-01-14",
+      "title_ko": "0.9.0.2 핫픽스 안내",
+      "title_en": "About the 0.9.0.2 hotfix",
+      "body_ko": "듀얼 스크린 버그 수정이 적용되었습니다\n\n• 듀얼 스크린 : 3DS, NDS 게임을 켜면 Nori가 게임 화면을 덮던 문제 수정\n• 듀얼 스크린 : 하단 화면 콘솔 아이콘의 모서리가 테두리 밖으로 튀어나오던 문제 수정",
+      "body_en": "Dual screen bug fixes\n\n• Dual screen : Fixed Nori covering the game when starting 3DS and NDS games\n• Dual screen : Fixed the corners of console icons sticking out past their borders on the bottom screen"
+    },
+    {
       "id": "2026-12-30-0901",
       "date": "2026-12-30",
       "until": "2027-01-12",
