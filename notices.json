@@ -1,6 +1,15 @@
 {
   "notices": [
     {
+      "id": "2027-01-02-091",
+      "date": "2027-01-02",
+      "until": "2027-01-16",
+      "title_ko": "0.9.1 업데이트 안내",
+      "title_en": "About 0.9.1",
+      "body_ko": "노리 테마와 앱 독이 추가되었습니다\n\n• 노리 테마 : 다른 사용자가 만든 테마를 런처 안에서 받아 적용, 아이콘과 로고, 배경화면만 골라 섞기 가능\n• 앱 독 : 홈 화면 하단에 자주 쓰는 앱을 6개까지 두고 바로 실행\n• 화면 모드 : 낮, 밤, 미드나잇, 시스템, 시간대 중에서 선택\n• 상단 구성 : 시계와 배터리를 프로필 옆으로 이동\n• 테마 등록 : playnori.app에서 직접 만든 테마 등록 가능",
+      "body_en": "Nori Themes and the app dock are here\n\n• Nori Themes : Download and apply themes made by other users inside Nori, or mix icons, logos and backgrounds\n• App dock : Keep up to 6 apps at the bottom of Home and open them right away\n• Appearance : Choose Day, Night, Midnight, System or By time\n• Top bar : The clock and battery now sit next to your profile\n• Share a theme : Submit your own theme at playnori.app"
+    },
+    {
       "id": "2026-12-31-0902",
       "date": "2026-12-31",
       "until": "2027-01-14",
