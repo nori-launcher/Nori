@@ -39,7 +39,7 @@
 > Please report anything odd in [Issues](../../issues/new/choose) and it will be fixed in the next version.
 
 > [!NOTE]
-> Nori is made by a solo developer in Korea. The app comes in English and Korean and follows your device language.
+> Nori is produced by Jaebogg in Korea. I plan it, decide how it looks and works, and test it myself. The code is written with AI tools, and some of the artwork is made with AI too. The app comes in English and Korean and follows your device language.
 > English replies may be a little slow or go through a translator. Thanks for your patience!
 
 ## What is Nori?
@@ -380,4 +380,4 @@ Yes. It's designed for landscape and works with touch, but it's most comfortable
 
 ---
 
-<p align="center">Made by 장재복</p>
+<p align="center">Produced by 장재복</p>
